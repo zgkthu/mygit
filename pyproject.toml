@@ -1,0 +1,7 @@
+[project]
+name = "mygit"
+version = "0.1.0"
+description = "Use python to simulate git"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
